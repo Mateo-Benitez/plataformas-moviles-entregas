@@ -1,0 +1,23 @@
+/* Bandera: misma altura en todas las tarjetas, sin recortarla */
+.bandera {
+    height: 160px;
+    object-fit: contain;
+    padding: 12px;
+    background-color: #f8fafc;
+}
+
+/* Animación simple: las tarjetas aparecen subiendo un poco */
+.tarjeta {
+    animation: aparecer 0.4s ease-out;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
